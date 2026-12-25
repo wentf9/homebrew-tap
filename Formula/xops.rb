@@ -5,25 +5,25 @@ class Xops < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/wentf9/xops-cli/releases/download/v0.17.0/xops-darwin-arm64.tar.gz"
-      sha256 "b5894376ba352266a03975975ef77d5ce2844b91299cf7561ee1b91c9e529f32"
+      url "https://github.com/wentf9/xops-cli/releases/download/v0.18.0/xops-darwin-arm64.tar.gz"
+      sha256 "dd1ec70db946ab7acd78c4acbad6e46a2b9d6b119c423d9e3fa55f86c86ab66b"
     end
 
     on_intel do
-      url "https://github.com/wentf9/xops-cli/releases/download/v0.17.0/xops-darwin-amd64.tar.gz"
-      sha256 "6ebf4c2bdbcdbbbfa27afff5a9ee25e4a7ac9663534c9196c8d9eb6ee0b0f727"
+      url "https://github.com/wentf9/xops-cli/releases/download/v0.18.0/xops-darwin-amd64.tar.gz"
+      sha256 "0ce2b4ddac0b16b1a00561d121dab16e9cc79a4f4732b5e913cdfd1a9095c6d6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/wentf9/xops-cli/releases/download/v0.17.0/xops-linux-aarch64.tar.gz"
-      sha256 "6480f0cbe31e5ff79515f7c29a3ae32b706a58eedfae5d6c769ad8e974948dd4"
+      url "https://github.com/wentf9/xops-cli/releases/download/v0.18.0/xops-linux-aarch64.tar.gz"
+      sha256 "943e3ae9f3300932c7bee3303f7d7885b494ac9776326d767c840b373d6206f0"
     end
 
     on_intel do
-      url "https://github.com/wentf9/xops-cli/releases/download/v0.17.0/xops-linux-amd64.tar.gz"
-      sha256 "3b3051bf498280f26f7c2ee77459d3f054053e209a7c7454f10dd8cecb69baeb"
+      url "https://github.com/wentf9/xops-cli/releases/download/v0.18.0/xops-linux-amd64.tar.gz"
+      sha256 "39d25bdf2a7bede19454086fc0536289ff037faf02b9ee22ec5bc7dcb96008ec"
     end
   end
 
